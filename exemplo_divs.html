@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            header, section, aside, footer{
+                background-color: #ccc;
+            }
+
+            article{
+                background-color: #888;
+            }
+
+            .container{
+                display: flex;
+                flex:8;
+            }
+
+            section{
+                flex: 3;
+                order:2;
+            }
+
+            aside{
+                flex: 7;
+                order:1;
+            }
+            p{
+                text-align: center;
+            }
+           html, body{
+                margin: 0;
+                height: 100%;
+                overflow: hidden;
+            }
+            .container-v{
+                height: 100%;
+                flex-direction: column;
+                display: flex;
+            }
+            header, footer{
+                flex:1;
+            }
+        </style>
+    </head>
+    <body>
+    <div class="container-v">
+        <header>
+        <p>HEADER</p>
+    </header>
+
+    <div class="container">
+    <section>
+        <p>SECTION</p>
+        <article>
+            <p>ARTICLE</p>
+        </article>
+    </section>
+    <aside>
+        <p>ASIDE</p>
+    </aside>
+    </div>
+
+    <footer>
+        <p> FOOTER</p>
+    </footer>
+    </div>
+    </body>
+</html>
